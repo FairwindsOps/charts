@@ -6,6 +6,8 @@ insights:
   tokenSecretName: ""
 
 global:
+  # global.logLevel -- Log level (debug, info, warn, error) for every plugin that supports it. Override per plugin with `<plugin>.logLevel`.
+  logLevel: info
   proxy:
     # global.proxy.http -- Annotations used to access the proxy servers(http).
     http:
@@ -158,6 +160,8 @@ goldilocks:
 
 opa:
   enabled: false
+  # opa.logLevel -- Log level (debug, info, warn, error). Empty uses global.logLevel.
+  logLevel: ""
   schedule: "rand * * * *"
   role: "view"
   timeout: 300
@@ -210,6 +214,8 @@ opa:
 
 workloads:
   enabled: true
+  # workloads.logLevel -- Log level (debug, info, warn, error). Empty uses global.logLevel.
+  logLevel: ""
   schedule: "rand * * * *"
   timeout: 300
   image:
@@ -243,6 +249,8 @@ nova:
 
 rbac-reporter:
   enabled: false
+  # rbac-reporter.logLevel -- Log level (debug, info, warn, error). Empty uses global.logLevel.
+  logLevel: ""
   schedule: "rand * * * *"
   timeout: 300
   image:
@@ -272,6 +280,8 @@ rbac-reporter:
 #     registryAuthsSecret: image-trust-registry-auths
 image-trust:
   enabled: false
+  # image-trust.logLevel -- Log level (debug, info, warn, error). Empty uses global.logLevel.
+  logLevel: ""
   schedule: "rand * * * *"
   timeout: 1200
   # modes -- Verification modes: cosign-keyless, cosign-key, cosign-attestation-keyless, cosign-attestation-key
@@ -385,6 +395,8 @@ image-trust:
 
 kube-bench:
   enabled: false
+  # kube-bench.logLevel -- Log level (debug, info, warn, error). Empty uses global.logLevel.
+  logLevel: ""
   schedule: "rand * * * *"
   mode: "cronjob"
   hourInterval: 2
@@ -408,6 +420,8 @@ kube-bench:
 
 trivy:
   enabled: false
+  # trivy.logLevel -- Log level (debug, info, warn, error). Empty uses global.logLevel.
+  logLevel: ""
   namespaceBlacklist: []
   namespaceBlocklist: []
   namespaceAllowlist: []
@@ -458,6 +472,8 @@ pluto:
 
 prometheus-metrics:
   enabled: false
+  # prometheus-metrics.logLevel -- Log level (debug, info, warn, error). Empty uses global.logLevel.
+  logLevel: ""
   installPrometheusServer: false
   schedule: "0/10 * * * *"
   timeout: 300
@@ -735,6 +751,8 @@ cloudcosts:
 # requires a custom VPA configuration to work properly, see `right-sizer-vpa` section below in this values file
 right-sizer:
   enabled: false
+  # right-sizer.logLevel -- Log level (debug, info, warn, error). Empty uses global.logLevel.
+  logLevel: ""
   enableClosedBeta: false
   image:
     repository: quay.io/fairwinds/insights-right-sizer
@@ -915,6 +933,8 @@ right-sizer-vpa:
 
 falco:
   enabled: false
+  # falco.logLevel -- Log level (debug, info, warn, error). Empty uses global.logLevel.
+  logLevel: ""
   installFalco: false
   statefulset: true
   persistence:
@@ -980,6 +1000,8 @@ falcosecurity:
 
 kyverno:
   enabled: false
+  # kyverno.logLevel -- Log level (debug, info, warn, error). Empty uses global.logLevel.
+  logLevel: ""
   schedule: "rand * * * *"
   image:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/kyverno
@@ -1013,11 +1035,13 @@ kyverno-policy-sync:
     validatePolicies: true
     # kyverno-policy-sync.config.lockTimeout -- Lock timeout for preventing concurrent operations (default: "10m")
     lockTimeout: "10m"
-    # kyverno-policy-sync.config.logLevel -- Log level (debug, info, warn, error) (default: "info")
-    logLevel: "info"
+    # kyverno-policy-sync.config.logLevel -- Log level (debug, info, warn, error). Empty uses global.logLevel.
+    logLevel: ""
 
 onDemandJobRunner:
   enabled: true
+  # onDemandJobRunner.logLevel -- Log level (debug, info, warn, error). Empty uses global.logLevel.
+  logLevel: ""
   pollInterval: "15s"
   image:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/on-demand-job-runner
@@ -1053,7 +1077,8 @@ insights-event-watcher:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/insights-event-watcher
     tag: "0.2.80"
     pullPolicy: Always
-  logLevel: "info"
+  # insights-event-watcher.logLevel -- Log level (debug, info, warn, error). Empty uses global.logLevel.
+  logLevel: ""
   # Health check configuration
   healthChecks:
     enabled: true

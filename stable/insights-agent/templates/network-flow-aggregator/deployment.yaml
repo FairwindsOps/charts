@@ -77,10 +77,7 @@ spec:
             - name: MAX_AGE
               value: {{ $agg.maxAge | quote }}
             {{- end }}
-            {{- if $agg.logLevel }}
-            - name: LOG_LEVEL
-              value: {{ $agg.logLevel | quote }}
-            {{- end }}
+            {{ include "log-level-env-spec" (list $ $agg.logLevel) | indent 12 | trim }}
             {{- if $agg.disableKube }}
             - name: DISABLE_KUBE
               value: "true"

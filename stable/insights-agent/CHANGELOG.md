@@ -1,5 +1,10 @@
 # Changelog
 
+## 6.30.0
+* Add `global.logLevel` (default `info`) and per-plugin `<plugin>.logLevel` values that set the `LOG_LEVEL` environment variable of the Fairwinds plugins. The plugin value wins over `global.logLevel`.
+* `insights-event-watcher.logLevel` and `kyverno-policy-sync.config.logLevel` now default to empty so they inherit `global.logLevel`.
+* `insights-event-watcher` no longer receives `--verbose`; the level is passed through `LOG_LEVEL`, which requires the event-watcher image `0.2.81` or newer.
+
 ## 6.29.4
 * Bumped `device-metrics-exporter-charts` to `v1.5.4`
 

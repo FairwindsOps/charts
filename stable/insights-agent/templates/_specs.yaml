@@ -216,6 +216,15 @@ securityContext:
   {{- end }}
 {{- end }}
 
+{{/* Takes (list root pluginLogLevel). The plugin value wins over global.logLevel. */}}
+{{ define "log-level-env-spec" }}
+{{- $level := default (index . 0).Values.global.logLevel (index . 1) }}
+{{- if $level }}
+- name: LOG_LEVEL
+  value: {{ $level | quote }}
+{{- end }}
+{{- end }}
+
 {{ define "proxy-env-spec" }}
 {{- if .Values.global.proxy.https }}
 - name: https_proxy

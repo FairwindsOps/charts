@@ -13,6 +13,9 @@ global:
   # global.sslCertFileSecretKey -- The key, within global.sslCertFileSecretName, containing an SSL certificate file to be used when communicating with a self-hosted Insights API.
   sslCertFileSecretKey:
 
+# logLevel -- Log level of the admission controller (debug, info, warn, error)
+logLevel: info
+
 insights:
   # insights.organization -- The name of your Organization from Fairwinds Insights
   organization: ""
