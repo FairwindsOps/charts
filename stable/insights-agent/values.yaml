@@ -1051,7 +1051,7 @@ insights-event-watcher:
   enabled: false
   image:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/insights-event-watcher
-    tag: "0.2.80"
+    tag: "0.2.81"
     pullPolicy: Always
   logLevel: "info"
   # Health check configuration
