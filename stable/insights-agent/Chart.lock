@@ -1,19 +1,19 @@
 dependencies:
 - name: goldilocks
   repository: https://charts.fairwinds.com/stable
-  version: 11.3.1
+  version: 11.3.2
 - name: prometheus
   repository: https://prometheus-community.github.io/helm-charts
   version: 29.47.2
 - name: insights-admission
   repository: https://charts.fairwinds.com/stable
-  version: 2.1.0
+  version: 2.2.0
 - name: falco
   repository: https://falcosecurity.github.io/charts
   version: 9.2.2
 - name: vpa
   repository: https://charts.fairwinds.com/stable
-  version: 5.2.0
+  version: 5.2.1
 - name: trivy
   repository: https://aquasecurity.github.io/helm-charts/
   version: 0.28.2
@@ -23,5 +23,5 @@ dependencies:
 - name: device-metrics-exporter-charts
   repository: https://rocm.github.io/device-metrics-exporter
   version: v1.5.4
-digest: sha256:638015badc695d06b9cc95dfaa643b24a0f846be8a09046f2018ac87a7ffef52
-generated: "2026-11-30T14:02:30.013386282Z"
+digest: sha256:7d49e1eead914bf39f803324e207de0d2064c60592246809d74bc3ea9d58eb0b
+generated: "2026-11-30T17:44:32.712152134Z"
