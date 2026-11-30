@@ -1,6 +1,9 @@
 # Changelog
 
-## 6.30.1
+## 6.30.0
+* Add `global.logLevel` (default `info`) and per-plugin `<plugin>.logLevel` values that set the `LOG_LEVEL` environment variable of the Fairwinds plugins. The plugin value wins over `global.logLevel`.
+* `insights-event-watcher.logLevel` and `kyverno-policy-sync.config.logLevel` now default to empty so they inherit `global.logLevel`.
+* `insights-event-watcher` no longer receives `--verbose`; the level is passed through `LOG_LEVEL`, which requires the event-watcher image `0.2.82` or newer.
 * Bumped plugin images to the releases that read `LOG_LEVEL`:
   * `us-docker.pkg.dev/fairwinds-ops/oss/falco-agent` to `0.4.57`
   * `us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench` to `0.6.43`
@@ -17,10 +20,8 @@
   * `us-docker.pkg.dev/fairwinds-ops/oss/right-sizer` to `0.6.44`
   * `us-docker.pkg.dev/fairwinds-ops/oss/workloads` to `2.18.8`
 
-## 6.30.0
-* Add `global.logLevel` (default `info`) and per-plugin `<plugin>.logLevel` values that set the `LOG_LEVEL` environment variable of the Fairwinds plugins. The plugin value wins over `global.logLevel`.
-* `insights-event-watcher.logLevel` and `kyverno-policy-sync.config.logLevel` now default to empty so they inherit `global.logLevel`.
-* `insights-event-watcher` no longer receives `--verbose`; the level is passed through `LOG_LEVEL`, which requires the event-watcher image `0.2.82` or newer.
+## 6.29.5
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/insights-event-watcher` to `0.2.81`
 
 ## 6.29.4
 * Bumped `device-metrics-exporter-charts` to `v1.5.4`
