@@ -1,5 +1,8 @@
 # Changelog
 
+## 6.29.4
+* Bumped `device-metrics-exporter-charts` to `v1.5.4`
+
 ## 6.29.3
 * Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench` to `0.6.42`
 * Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-opa` to `3.1.56`
