@@ -1,5 +1,9 @@
 # Changelog
 
+## 11.8.3
+* Bumped `alpine/kubectl` to `1.37.2`
+* Bumped `swaggerapi/swagger-ui` to `v5.36.0`
+
 ## 11.8.2
 * Bumped `insights-api` to `19.0.19`
 

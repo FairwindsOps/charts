@@ -1,5 +1,8 @@
 # Changelog
 
+## 6.29.5
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/insights-event-watcher` to `0.2.81`
+
 ## 6.29.4
 * Bumped `device-metrics-exporter-charts` to `v1.5.4`
 
