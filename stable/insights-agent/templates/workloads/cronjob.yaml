@@ -17,5 +17,6 @@ spec:
             {{ include "security-context" . | indent 12 | trim }}
             env:
             {{ include "proxy-env-spec" . | indent 12 | trim }}
+            {{ include "log-level-env-spec" (list . (index .Values "workloads" "logLevel")) | indent 12 | trim }}
           {{ include "uploaderContainer" . | indent 10 | trim }}
 {{- end -}}

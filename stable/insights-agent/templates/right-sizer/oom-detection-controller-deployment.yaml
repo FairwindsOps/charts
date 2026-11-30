@@ -35,6 +35,7 @@ spec:
           - containerPort: 8080
           env:
           {{ include "proxy-env-spec" . | indent 12 | trim }}
+          {{ include "log-level-env-spec" (list . (index .Values "right-sizer" "logLevel")) | indent 10 | trim }}
           securityContext:
             {{- toYaml (index .Values "right-sizer" "oom-detection" "containerSecurityContext") | nindent 12 }}
           image: "{{ (index .Values "right-sizer" "oom-detection" "image" "repository") }}:{{ (index .Values "right-sizer" "oom-detection" "image" "tag") }}"

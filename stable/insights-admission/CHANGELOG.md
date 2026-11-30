@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.3.0
+* Add `logLevel` value (default `info`) that sets the `LOG_LEVEL` environment variable of the admission controller
+* Bumped admission controller image to `2.3.44`, the release that reads `LOG_LEVEL`
+
 ## 2.2.0
 * Bumped `python` to `3.15.2-alpine3.23`
 

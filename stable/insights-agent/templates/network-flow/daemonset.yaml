@@ -80,10 +80,7 @@ spec:
             - name: FLUSH_INTERVAL
               value: {{ $agent.flushInterval | quote }}
             {{- end }}
-            {{- if $agent.logLevel }}
-            - name: LOG_LEVEL
-              value: {{ $agent.logLevel | quote }}
-            {{- end }}
+            {{ include "log-level-env-spec" (list $ $agent.logLevel) | indent 12 | trim }}
             {{- if $gadgetVersion }}
             - name: TRACE_TCP_IMAGE
               value: ghcr.io/inspektor-gadget/gadget/trace_tcp:{{ $gadgetVersion }}

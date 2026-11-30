@@ -104,6 +104,7 @@ spec:
               - "./report.sh"
             env:
             {{ include "proxy-env-spec" . | indent 12 | trim }}
+            {{ include "log-level-env-spec" (list . (index .Values "image-trust" "logLevel")) | indent 12 | trim }}
             {{ include "ssl-cert-file-env-spec" . | indent 12 }}
             {{- include "image-trust-env" . | nindent 12 }}
             {{- range $key, $value := $cfg.env }}
