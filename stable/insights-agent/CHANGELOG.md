@@ -1,5 +1,8 @@
 # Changelog
 
+## 6.31.0
+* Bumped `insights-admission` to `2.2.*`
+
 ## 6.30.0
 * Add `global.logLevel` (default `info`) and per-plugin `<plugin>.logLevel` values that set the `LOG_LEVEL` environment variable of the Fairwinds plugins. The plugin value wins over `global.logLevel`.
 * `insights-event-watcher.logLevel` and `kyverno-policy-sync.config.logLevel` now default to empty so they inherit `global.logLevel`.
