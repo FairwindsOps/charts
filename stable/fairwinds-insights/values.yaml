@@ -1736,12 +1736,12 @@ temporalSchedulers:
   - name: hourly-kev-sync
     workflowType: UpdateKEVCatalogWorkflow
     taskQueue: general.wq
-    cron: "0 * * * *" # hourly, on the hour
+    cron: "0 * * * *"  # hourly, on the hour
     overlapPolicy: Skip
   - name: daily-epss-sync
     workflowType: UpdateEPSSScoresWorkflow
     taskQueue: general.wq
-    cron: "0 14 * * *" # daily @ 2PM UTC, after the ~13:30 UTC publish
+    cron: "0 14 * * *"  # daily @ 2PM UTC, after the ~13:30 UTC publish
     overlapPolicy: Skip
 
 # -- GCP Cloud Billing / Compute pricing for UpdateGCPCloudPricingWorkflow (general-worker). Off by default. With no secret, ADC is used (DefaultTokenSource) and GOOGLE_APPLICATION_CREDENTIALS is not set.
