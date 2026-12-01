@@ -1,4 +1,5 @@
 replicas: 1
+logLevel: info
 insights:
   host: http://insights-admission-test:8080
   organization: acme-co

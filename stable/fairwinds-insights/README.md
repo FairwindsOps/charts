@@ -31,8 +31,8 @@ See [insights.docs.fairwinds.com](https://insights.docs.fairwinds.com/technical-
 | cronjobImage.repository | string | `"us-docker.pkg.dev/fairwinds-ops/insights/insights-cronjob"` | Docker image repository for maintenance CronJobs. |
 | cronjobImage.tag | string | `nil` | Overrides tag for the cronjob image, defaults to image.tag |
 | openApiImage.repository | string | `"swaggerapi/swagger-ui"` | Docker image repository for the Open API server |
-| openApiImage.tag | string | `"v5.34.1"` | Overrides tag for the Open API server, defaults to image.tag |
-| options.agentChartTargetVersion | string | `"6.19.1"` | Which version of the Insights Agent is supported by this version of Fairwinds Insights |
+| openApiImage.tag | string | `"v5.36.0"` | Overrides tag for the Open API server, defaults to image.tag |
+| options.agentChartTargetVersion | string | `"6.31.0"` | Which version of the Insights Agent is supported by this version of Fairwinds Insights |
 | options.insightsSAASHost | string | `"https://insights.fairwinds.com"` | Do not change, this is the hostname that Fairwinds Insights will reach out to for license verification. |
 | options.allowHTTPCookies | bool | `false` | Allow cookies to work over HTTP instead of requiring HTTPS. This generally should not be changed. |
 | options.dashboardConfig | string | `"config.self.js"` | Configuration file to use for the front-end. This generally should not be changed. |
@@ -180,6 +180,7 @@ See [insights.docs.fairwinds.com](https://insights.docs.fairwinds.com/technical-
 | admissionApi.ingress.pathType | string | `"ImplementationSpecific"` | Ingress path type. Use ImplementationSpecific for ALB path wildcards. |
 | admissionApi.service.type | string | `nil` | Service type for the admission API server |
 | admissionApi.additionalEnvVars | list | `[{"name":"POSTGRES_MAX_IDLE_CONNS","value":"5"},{"name":"POSTGRES_MAX_OPEN_CONNS","value":"15"}]` | Extra env vars for the admission API server. |
+| openApi.enabled | bool | `true` | Deploy the Open API (Swagger UI) server. |
 | openApi.port | int | `8080` | Port for the Open API server to listen on. |
 | openApi.pdb.enabled | bool | `false` | Create a pod disruption budget for the Open API server. |
 | openApi.pdb.minReplicas | int | `1` | How many replicas should always exist for the Open API server. |
@@ -405,7 +406,7 @@ See [insights.docs.fairwinds.com](https://insights.docs.fairwinds.com/technical-
 | migrateHealthScoreJob.resources.requests.cpu | string | `"80m"` |  |
 | migrateHealthScoreJob.resources.requests.memory | string | `"128Mi"` |  |
 | cronjobExecutor.image.repository | string | `"alpine/kubectl"` |  |
-| cronjobExecutor.image.tag | string | `"1.37.1"` |  |
+| cronjobExecutor.image.tag | string | `"1.37.2"` |  |
 | cronjobExecutor.resources.limits.cpu | string | `"100m"` |  |
 | cronjobExecutor.resources.limits.memory | string | `"64Mi"` |  |
 | cronjobExecutor.resources.requests.cpu | string | `"1m"` |  |

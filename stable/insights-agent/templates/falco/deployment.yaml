@@ -66,6 +66,7 @@ spec:
           mountPath: /output
         env:
         {{ include "proxy-env-spec" . | indent 8 | trim }}
+        {{ include "log-level-env-spec" (list . (index .Values "falco" "logLevel")) | indent 8 | trim }}
       {{- if .Values.falco.containerSecurityContext }}
         securityContext:
           {{- toYaml .Values.falco.containerSecurityContext | nindent 12 }}

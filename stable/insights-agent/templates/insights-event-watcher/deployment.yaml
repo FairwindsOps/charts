@@ -51,9 +51,6 @@ spec:
         - --console
         {{- end }}
         - --poll-interval={{ (index .Values "insights-event-watcher" "pollInterval") | default "15s" }}
-        {{- if (index .Values "insights-event-watcher" "logLevel") | default "info" | eq "debug" }}
-        - --verbose
-        {{- end }}
         env:
         - name: NODE_NAME
           valueFrom:
@@ -79,6 +76,7 @@ spec:
           value: {{ (index .Values "insights-event-watcher" "cloudwatch" "region") }}
         {{- end }}
         {{ include "proxy-env-spec" . | indent 8 | trim }}
+        {{ include "log-level-env-spec" (list . (index .Values "insights-event-watcher" "logLevel")) | indent 8 | trim }}
         {{- range $key, $value := (index .Values "insights-event-watcher" "env") }}
         - name: {{ $key }}
           value: {{ $value | quote }}

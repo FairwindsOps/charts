@@ -1,5 +1,177 @@
 # Changelog
 
+## 6.31.0
+* Bumped `insights-admission` to `2.2.*`
+
+## 6.30.0
+* Add `global.logLevel` (default `info`) and per-plugin `<plugin>.logLevel` values that set the `LOG_LEVEL` environment variable of the Fairwinds plugins. The plugin value wins over `global.logLevel`.
+* `insights-event-watcher.logLevel` and `kyverno-policy-sync.config.logLevel` now default to empty so they inherit `global.logLevel`.
+* `insights-event-watcher` no longer receives `--verbose`; the level is passed through `LOG_LEVEL`, which requires the event-watcher image `0.2.82` or newer.
+* `us-docker.pkg.dev/fairwinds-ops/oss/insights-admission-controller` to `2.3.44`
+* `us-docker.pkg.dev/fairwinds-ops/oss/prometheus-collector` to `1.9.41`
+
+## 6.29.6
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/falco-agent` to `0.4.57`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench` to `0.6.43`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-opa` to `3.1.57`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-trivy` to `0.34.59`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/image-trust` to `0.1.33`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/insights-event-watcher` to `0.2.82`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/kyverno` to `0.6.31`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/network-flow` to `0.0.36`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/on-demand-job-runner` to `0.2.51`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/rbac-reporter` to `1.4.48`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/right-sizer` to `0.6.44`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/workloads` to `2.18.8`
+
+## 6.29.5
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/insights-event-watcher` to `0.2.81`
+
+## 6.29.4
+* Bumped `device-metrics-exporter-charts` to `v1.5.4`
+
+## 6.29.3
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench` to `0.6.42`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-opa` to `3.1.56`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-trivy` to `0.34.58`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/goldilocks` to `v4.16.5`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/nova` to `v3.12.4`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/pluto` to `v5.24.6`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/polaris` to `v10.2.7`
+
+## 6.29.2
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/falco-agent` to `0.4.56`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench-aggregator` to `0.4.41`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/insights-event-watcher` to `0.2.80`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/kyverno` to `0.6.30`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/kyverno-policy-sync` to `0.2.50`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/network-flow` to `0.0.35`
+
+## 6.29.1
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/image-trust` to `0.1.32`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/network-flow-aggregator` to `0.0.40`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/on-demand-job-runner` to `0.2.50`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/rbac-reporter` to `1.4.47`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/right-sizer` to `0.6.43`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/workloads` to `2.18.7`
+
+## 6.29.0
+* Bumped `goldilocks` to `11.3.*`
+
+## 6.28.1
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/falco-agent` to `0.4.55`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench` to `0.6.41`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench-aggregator` to `0.4.40`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-opa` to `3.1.55`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-trivy` to `0.34.57`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/image-trust` to `0.1.31`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/insights-event-watcher` to `0.2.79`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/kyverno` to `0.6.29`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/kyverno-policy-sync` to `0.2.49`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/network-flow` to `0.0.34`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/network-flow-aggregator` to `0.0.39`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/on-demand-job-runner` to `0.2.49`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/rbac-reporter` to `1.4.46`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/right-sizer` to `0.6.42`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/workloads` to `2.18.6`
+
+## 6.28.0
+* Bumped `python` to `3.15-alpine`
+
+## 6.27.2
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/falco-agent` to `0.4.54`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench-aggregator` to `0.4.39`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-opa` to `3.1.54`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-trivy` to `0.34.56`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/image-trust` to `0.1.30`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/insights-event-watcher` to `0.2.78`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/insights-uploader` to `0.6.18`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/insights-utils` to `0.0.23`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/kyverno` to `0.6.28`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/kyverno-policy-sync` to `0.2.48`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/network-flow-aggregator` to `0.0.38`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/on-demand-job-runner` to `0.2.48`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/rbac-reporter` to `1.4.45`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/workloads` to `2.18.5`
+
+## 6.27.1
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/goldilocks` to `v4.16.4`
+
+## 6.27.0
+* Bumped `vpa` to `5.2.*`
+
+## 6.26.0
+* Bumped `prometheus` to `29.47.*`
+
+## 6.25.0
+* Bumped `prometheus` to `29.46.*`
+
+## 6.24.1
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/falco-agent` to `0.4.53`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench` to `0.6.40`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench-aggregator` to `0.4.38`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-opa` to `3.1.53`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-trivy` to `0.34.55`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/image-trust` to `0.1.29`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/insights-event-watcher` to `0.2.77`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/kyverno` to `0.6.27`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/kyverno-policy-sync` to `0.2.47`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/network-flow` to `0.0.33`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/network-flow-aggregator` to `0.0.37`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/on-demand-job-runner` to `0.2.47`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/rbac-reporter` to `1.4.44`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/right-sizer` to `0.6.41`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/workloads` to `2.18.4`
+
+## 6.24.0
+* Bumped `dcgm-exporter` to `4.9.0`
+
+## 6.23.1
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/cloud-costs` to `1.1.12`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/falco-agent` to `0.4.52`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench` to `0.6.39`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench-aggregator` to `0.4.37`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-opa` to `3.1.52`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-trivy` to `0.34.54`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/image-trust` to `0.1.28`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/insights-event-watcher` to `0.2.76`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/insights-uploader` to `0.6.17`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/insights-utils` to `0.0.22`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/kyverno` to `0.6.26`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/kyverno-policy-sync` to `0.2.46`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/network-flow` to `0.0.32`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/network-flow-aggregator` to `0.0.36`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/on-demand-job-runner` to `0.2.46`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/rbac-reporter` to `1.4.43`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/right-sizer` to `0.6.40`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/workloads` to `2.18.3`
+
+## 6.23.0
+* Bumped `prometheus` to `29.44.*`
+
+## 6.22.0
+* Bumped `insights-admission` to `2.1.*`
+
+## 6.21.2
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/falco-agent` to `0.4.51`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench` to `0.6.38`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench-aggregator` to `0.4.36`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-opa` to `3.1.51`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-trivy` to `0.34.52`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/image-trust` to `0.1.27`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/insights-event-watcher` to `0.2.75`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/kyverno` to `0.6.25`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/kyverno-policy-sync` to `0.2.45`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/network-flow` to `0.0.31`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/network-flow-aggregator` to `0.0.35`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/on-demand-job-runner` to `0.2.45`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/rbac-reporter` to `1.4.42`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/right-sizer` to `0.6.39`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/workloads` to `2.18.2`
+
+## 6.21.1
+* Bumped `trivy` to `0.28.2`
+
 ## 6.21.0
 * Bumped `trivy` to `0.28.1`
 

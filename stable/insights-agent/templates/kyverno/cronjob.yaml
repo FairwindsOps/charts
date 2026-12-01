@@ -14,6 +14,7 @@ spec:
           containers:
           - {{ include "container-spec" . | indent 12 | trim }}
             {{ include "proxy-env-spec" . | indent 12 | trim }}
+            {{ include "log-level-env-spec" (list . (index .Values "kyverno" "logLevel")) | indent 12 | trim }}
             {{ include "security-context" . | indent 12 | trim }}
           {{ include "uploaderContainer" . | indent 10 | trim }}
 {{- end -}}

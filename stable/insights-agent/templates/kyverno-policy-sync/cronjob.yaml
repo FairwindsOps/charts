@@ -15,6 +15,7 @@ spec:
           - {{ include "container-spec" . | indent 12 | trim }}
             env:
             {{ include "proxy-env-spec" . | indent 12 | trim }}
+            {{ include "log-level-env-spec" (list . (index .Values "kyverno-policy-sync" "config" "logLevel")) | indent 12 | trim }}
             - name: FAIRWINDS_INSIGHTS_HOST
               value: {{ .Values.insights.host | quote }}
             - name: FAIRWINDS_TOKEN
@@ -36,8 +37,6 @@ spec:
               value: {{ (index .Values "kyverno-policy-sync").config.validatePolicies | quote }}
             - name: LOCK_TIMEOUT
               value: {{ (index .Values "kyverno-policy-sync").config.lockTimeout | quote }}
-            - name: LOG_LEVEL
-              value: {{ (index .Values "kyverno-policy-sync").config.logLevel | quote }}
             - name: FAIRWINDS_AGENT_CHART_VERSION
               value: {{ .Chart.Version | quote }}
             {{ include "security-context" . | indent 12 | trim }}

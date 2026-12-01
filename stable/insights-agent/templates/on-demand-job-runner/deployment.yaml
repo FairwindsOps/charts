@@ -32,6 +32,7 @@ spec:
       - name: {{ .Label }}
         env:
         {{ include "proxy-env-spec" . | indent 8 | trim }}
+        {{ include "log-level-env-spec" (list . .Values.onDemandJobRunner.logLevel) | indent 8 | trim }}
         {{- range $key, $value := .Values.onDemandJobRunner.env }}
         - name: {{ $key }}
           value: {{ $value | quote }}

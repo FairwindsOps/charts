@@ -37,6 +37,7 @@ containers:
       fieldRef:
         fieldPath: spec.nodeName
   {{ include "proxy-env-spec" . | indent 2 | trim }}
+  {{ include "log-level-env-spec" (list . (index .Values "kube-bench" "logLevel")) | indent 2 | trim }}
   {{- if eq (index .Values "kube-bench" "mode") "cronjob" }}
   - name: RUN_ONCE
     value: "true"

@@ -76,6 +76,10 @@ spec:
             value: {{ $.Values.pluto.targetVersions | default (printf "k8s=v%s.%s.0" .Capabilities.KubeVersion.Major (trimSuffix "+" .Capabilities.KubeVersion.Minor)) }}
           - name: WEBHOOK_FAILURE_POLICY
             value: {{ .Values.webhookConfig.failurePolicy }}
+          {{- with .Values.logLevel }}
+          - name: LOG_LEVEL
+            value: {{ . | quote }}
+          {{- end }}
           {{- if .Values.service.usePod443 }}
           - name: WEBHOOK_PORT
             value: "443"
