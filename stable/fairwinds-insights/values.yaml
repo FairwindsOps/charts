@@ -1718,8 +1718,9 @@ temporalDeployments:
   #       cpu: 200m
   #       memory: 512Mi
 
-# -- Temporal workflow schedules (created via CLI on install/upgrade). Empty by default.
+# -- Temporal workflow schedules (created via CLI on install/upgrade). Defaults sync the CISA KEV catalog hourly and FIRST EPSS scores daily.
 # Each schedule is created or updated idempotently. Input will be passed to the workflow as a JSON object.
+# Setting this value replaces the defaults, so keep the KEV and EPSS entries when adding your own.
 # Example:
 # temporalSchedulers:
 #   - name: my-report-schedule
@@ -1731,7 +1732,17 @@ temporalDeployments:
 #       RecipientEmails:
 #         - user1@example.com
 #         - user2@example.com
-temporalSchedulers: []
+temporalSchedulers:
+  - name: hourly-kev-sync
+    workflowType: UpdateKEVCatalogWorkflow
+    taskQueue: general.wq
+    cron: "0 * * * *" # hourly, on the hour
+    overlapPolicy: Skip
+  - name: daily-epss-sync
+    workflowType: UpdateEPSSScoresWorkflow
+    taskQueue: general.wq
+    cron: "0 14 * * *" # daily @ 2PM UTC, after the ~13:30 UTC publish
+    overlapPolicy: Skip
 
 # -- GCP Cloud Billing / Compute pricing for UpdateGCPCloudPricingWorkflow (general-worker). Off by default. With no secret, ADC is used (DefaultTokenSource) and GOOGLE_APPLICATION_CREDENTIALS is not set.
 gcpPricing:
