@@ -1,5 +1,8 @@
 # Changelog
 
+## 11.11.0
+* Added default `temporalSchedulers` `hourly-kev-sync` and `daily-epss-sync`
+
 ## 11.10.1
 * Bumped `insights-api` to `19.0.22`
 
