@@ -1,5 +1,8 @@
 # Changelog
 
+## 6.32.0
+* Bumped `prometheus` to `29.49.*`
+
 ## 6.31.1
 * Bumped `us-docker.pkg.dev/fairwinds-ops/oss/falco-agent` to `0.4.58`
 * Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-trivy` to `0.34.60`
