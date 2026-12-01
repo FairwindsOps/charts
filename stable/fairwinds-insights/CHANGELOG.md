@@ -1,5 +1,81 @@
 # Changelog
 
+## 11.10.1
+* Bumped `insights-api` to `19.0.22`
+
+## 11.10.0
+* Bumped `agentChartTarget` to `6.31.0`
+
+## 11.9.0
+* Bumped `agentChartTarget` to `6.30.0`
+
+## 11.8.4
+* Bumped `insights-api` to `19.0.21`
+
+## 11.8.3
+* Bumped `alpine/kubectl` to `1.37.2`
+* Bumped `swaggerapi/swagger-ui` to `v5.36.0`
+
+## 11.8.2
+* Bumped `insights-api` to `19.0.19`
+
+## 11.8.1
+* Bumped `insights-api` to `19.0.17`
+
+## 11.8.0
+* Bumped `rustfs` to `1.0.6`
+
+## 11.7.1
+* Bumped `insights-api` to `19.0.15`
+
+## 11.7.0
+* Bumped `agentChartTarget` to `6.28.0`
+
+## 11.6.5
+* Bumped `swaggerapi/swagger-ui` to `v5.35.1`
+
+## 11.6.4
+* Bumped `insights-api` to `19.0.14`
+
+## 11.6.3
+* Added `openApi.enabled` (default `true`) to enable/disable the Swagger UI workload
+
+## 11.6.2
+* Bumped `insights-api` to `19.0.13`
+
+## 11.6.1
+* Bumped `insights-api` to `19.0.12`
+
+## 11.6.0
+* Bumped `agentChartTarget` to `6.27.0`
+
+## 11.5.1
+* Bumped `insights-api` to `19.0.11`
+
+## 11.5.0
+* Bumped `agentChartTarget` to `6.25.0`
+
+## 11.4.0
+* Bumped `agentChartTarget` to `6.24.1`
+
+## 11.3.3
+* Bumped `insights-api` to `19.0.10`
+
+## 11.3.2
+* Bumped `insights-api` to `19.0.9`
+
+## 11.3.1
+* Bumped `insights-api` to `19.0.7`
+
+## 11.3.0
+* Bumped `temporal` to `1.8.0`
+
+## 11.2.0
+* Bumped `agentChartTarget` to `6.21.0`
+
+## 11.1.3
+* Bumped `insights-api` to `19.0.5`
+
 ## 11.1.2
 * Bumped `insights-api` to `19.0.4`
 

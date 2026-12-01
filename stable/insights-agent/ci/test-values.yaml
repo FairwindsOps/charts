@@ -2,6 +2,9 @@
 cronjobs:
   suspend: true
 
+global:
+  logLevel: info
+
 insights:
   host: http://insights-agent-test:8080
   organization: acme-co

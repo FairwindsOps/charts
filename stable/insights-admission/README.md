@@ -46,6 +46,7 @@ rules:
 | global.proxy.no_proxy | string | `nil` | Annotations to provides a way to exclude traffic destined to certain hosts from using the proxy. |
 | global.sslCertFileSecretName | string | `nil` | The name of an existing Secret containing an SSL certificate file to be used when communicating with a self-hosted Insights API. |
 | global.sslCertFileSecretKey | string | `nil` | The key, within global.sslCertFileSecretName, containing an SSL certificate file to be used when communicating with a self-hosted Insights API. |
+| logLevel | string | `"info"` | Log level of the admission controller (debug, info, warn, error) |
 | insights.organization | string | `""` | The name of your Organization from Fairwinds Insights |
 | insights.cluster | string | `""` | The name of your cluster from Fairwinds Insights |
 | insights.host | string | `"https://insights.fairwinds.com"` | Override the hostname for Fairwinds Insights |
@@ -105,4 +106,4 @@ rules:
 | certManagerApiVersion | string | `""` | If secretName is empty, we assume that you use cert-manager to provision the admission controller certificates. This allows pinning the apiVersion rather than using helm capabilities detection. Useful for gitops tools such as ArgoCD |
 | privateKeyRotationPolicy | string | `"Always"` | cert-manager Certificate `spec.privateKey.rotationPolicy`. In cert-manager v1.18.0+ the default is `Always` (it was `Never` before). Set explicitly to silence warnings and pin behavior. Use `Always` to match the new default or `Never` for the pre-1.18 behavior. |
 | polaris.config | string | `nil` | Configuration for Polaris |
-| test | object | `{"enabled":false,"image":{"repository":"python","tag":"3.15.1-alpine3.23"}}` | Used for chart CI only - deploys a test deployment |
+| test | object | `{"enabled":false,"image":{"repository":"python","tag":"3.15.2-alpine3.23"}}` | Used for chart CI only - deploys a test deployment |
