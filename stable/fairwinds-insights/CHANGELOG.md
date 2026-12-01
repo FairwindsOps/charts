@@ -1,5 +1,8 @@
 # Changelog
 
+## 11.12.0
+* Bumped `agentChartTarget` to `6.32.0`
+
 ## 11.11.0
 * Added default `temporalSchedulers` `hourly-kev-sync` and `daily-epss-sync`
 
