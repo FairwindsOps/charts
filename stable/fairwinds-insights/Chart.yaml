@@ -1,8 +1,8 @@
 apiVersion: v2
-appVersion: "19.0.22"
+appVersion: "19.0.23"
 description: A Helm chart to run the Fairwinds Insights server
 name: fairwinds-insights
-version: 11.13.0
+version: 11.13.1
 kubeVersion: ">= 1.22.0-0"
 maintainers:
   - name: rbren
