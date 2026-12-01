@@ -220,7 +220,7 @@ workloads:
   timeout: 300
   image:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/workloads
-    tag: "2.18.8"
+    tag: "2.18.9"
   resources:
     requests:
       cpu: 100m
@@ -387,7 +387,7 @@ image-trust:
   env: {}
   image:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/image-trust
-    tag: "0.1.33"
+    tag: "0.1.34"
   resources:
     requests:
       cpu: 100m
@@ -439,7 +439,7 @@ trivy:
     TRIVY_JAVA_DB_REPOSITORY: ghcr.io/aquasecurity/trivy-java-db:1,public.ecr.aws/aquasecurity/trivy-java-db:1,docker.io/aquasec/trivy-java-db:1
   image:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/fw-trivy
-    tag: "0.34.59"
+    tag: "0.34.60"
   serviceAccount:
     annotations:
   resources:
@@ -490,7 +490,7 @@ prometheus-metrics:
   tenantId: ""
   image:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/prometheus-collector
-    tag: "1.9.41"
+    tag: "1.9.42"
   resources:
     requests:
       cpu: 100m
@@ -844,7 +844,7 @@ right-sizer:
     # This image is for the controller, the agent only runs the Insights uploader.
     image:
       repository: us-docker.pkg.dev/fairwinds-ops/oss/right-sizer
-      tag: "0.6.44"
+      tag: "0.6.45"
       pullPolicy: Always
 
     # oom-detection.stateconfigmapname -- The name of a ConfigMap where controller
@@ -950,7 +950,7 @@ falco:
     port: 3031
   image:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/falco-agent
-    tag: "0.4.57"
+    tag: "0.4.58"
     pullPolicy: Always
   podSecurityContext:
     fsGroup: 101

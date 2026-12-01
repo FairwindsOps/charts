@@ -1,5 +1,12 @@
 # Changelog
 
+## 6.31.1
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/falco-agent` to `0.4.58`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-trivy` to `0.34.60`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/image-trust` to `0.1.34`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/right-sizer` to `0.6.45`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/workloads` to `2.18.9`
+
 ## 6.31.0
 * Bumped `insights-admission` to `2.2.*`
 
