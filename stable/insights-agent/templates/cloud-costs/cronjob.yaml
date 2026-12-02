@@ -63,6 +63,7 @@ spec:
             - name: AWS_DEFAULT_REGION
               value: {{ required "You must set cloudcosts.aws.region, please see https://insights.docs.fairwinds.com/technical-details/reports/aws-costs/#agent-configuration" .Values.cloudcosts.aws.region }}
             {{ include "proxy-env-spec" . | indent 12 | trim }}
+            {{ include "ssl-cert-file-env-spec" . | indent 12 | trim }}
             command: ["./cloud-costs.sh"]
             args:
               - --provider
@@ -85,7 +86,6 @@ spec:
           {{ include "uploaderContainer" . | indent 10 | trim }}
             {{- end }}
           {{- if eq .Values.cloudcosts.provider "gcp" }}
-            {{ include "proxy-env-spec" . | indent 12 | trim }}
             - name: gcpconfig
               mountPath: /.config/gcloud/credentials
             - name: gcplogs
@@ -112,6 +112,9 @@ spec:
               - --days
               - "{{ .Values.cloudcosts.days }}"
               {{- end }}
+            env:
+            {{ include "proxy-env-spec" . | indent 12 | trim }}
+            {{ include "ssl-cert-file-env-spec" . | indent 12 | trim }}
             {{ include "security-context" . | indent 12 | trim }}
           {{ include "uploaderContainer" . | indent 10 | trim }}
             {{- end }}
@@ -123,6 +126,7 @@ spec:
             - name: AZURE_CONFIG_DIR
               value: /tmp/.azure
             {{ include "proxy-env-spec" . | indent 12 | trim }}
+            {{ include "ssl-cert-file-env-spec" . | indent 12 | trim }}
             command: ["./cloud-costs.sh"]
             args:
               - --provider

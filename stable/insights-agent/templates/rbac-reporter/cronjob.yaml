@@ -19,6 +19,7 @@ spec:
             command: ["rbac-reporter", "--output-file", "/output/rbac-reporter.json"]
             env:
             {{ include "proxy-env-spec" . | indent 12 | trim }}
+            {{ include "ssl-cert-file-env-spec" . | indent 12 | trim }}
             {{ include "log-level-env-spec" (list . (index .Values "rbac-reporter" "logLevel")) | indent 12 | trim }}
             {{ include "security-context" . | indent 12 | trim }}
           {{ include "uploaderContainer" . | indent 10 | trim }}

@@ -16,6 +16,7 @@ spec:
             command: ["/goldilocks", "summary", "--output-file", "/output/goldilocks.json"]
             env:
             {{ include "proxy-env-spec" . | indent 12 | trim }}
+            {{ include "ssl-cert-file-env-spec" . | indent 12 | trim }}
             {{ include "security-context" . | indent 12 | trim }}
           {{ include "uploaderContainer" . | indent 10 | trim }}
 {{- end -}}
