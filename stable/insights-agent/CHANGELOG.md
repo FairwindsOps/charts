@@ -1,5 +1,8 @@
 # Changelog
 
+## 6.35.0
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/cloud-costs` to `1.2.0`
+
 ## 6.34.1
 * Fixed `kyverno` CronJob rendering the `LOG_LEVEL` env entry under `volumeMounts`, which failed Kubernetes schema validation.
 * Fixed duplicate `env` keys in CronJobs when `global.sslCertFileSecretName` and `global.sslCertFileSecretKey` are set. `SSL_CERT_FILE` is now set once per container.
