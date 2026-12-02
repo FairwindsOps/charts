@@ -1,5 +1,11 @@
 # Changelog
 
+## 6.34.1
+* Fixed `kyverno` CronJob rendering the `LOG_LEVEL` env entry under `volumeMounts`, which failed Kubernetes schema validation.
+* Fixed duplicate `env` keys in CronJobs when `global.sslCertFileSecretName` and `global.sslCertFileSecretKey` are set. `SSL_CERT_FILE` is now set once per container.
+* Fixed `cloud-costs` GCP proxy variables rendering under `volumeMounts` instead of `env`.
+* Fixed `right-sizer` OOM detection controller failing to render when `global.proxy` is set.
+
 ## 6.34.0
 * Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-trivy` to `0.35.0`
 
