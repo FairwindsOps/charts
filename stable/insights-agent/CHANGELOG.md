@@ -1,5 +1,8 @@
 # Changelog
 
+## 6.35.1
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/cloud-costs` to `1.2.1`
+
 ## 6.35.0
 * Bumped `us-docker.pkg.dev/fairwinds-ops/oss/cloud-costs` to `1.2.0`
 * Bumped `us-docker.pkg.dev/fairwinds-ops/oss/insights-admission-controller` to `2.3.45`
