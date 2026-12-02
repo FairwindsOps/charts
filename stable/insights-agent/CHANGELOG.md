@@ -1,5 +1,8 @@
 # Changelog
 
+## 6.34.0
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-trivy` to `0.35.0`
+
 ## 6.33.0
 * Bumped `prometheus` to `30.0.*`
 
