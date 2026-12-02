@@ -15,6 +15,7 @@ spec:
           - {{ include "container-spec" . | indent 12 | trim }}
             env:
             {{ include "proxy-env-spec" . | indent 12 | trim }}
+            {{ include "ssl-cert-file-env-spec" . | indent 12 | trim }}
             {{ include "log-level-env-spec" (list . (index .Values "kyverno-policy-sync" "config" "logLevel")) | indent 12 | trim }}
             - name: FAIRWINDS_INSIGHTS_HOST
               value: {{ .Values.insights.host | quote }}

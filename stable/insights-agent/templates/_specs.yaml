@@ -110,10 +110,6 @@ image: "{{ .Config.image.repository }}:{{ .Config.image.tag }}"
 imagePullPolicy: Always
 resources:
   {{- toYaml .Config.resources | nindent 2 }}
-{{- if and .Values.global.sslCertFileSecretName .Values.global.sslCertFileSecretKey }}
-env:
-{{ include "ssl-cert-file-env-spec" . | trim }}
-{{- end }}
 volumeMounts:
 - name: output
   mountPath: /output
