@@ -1,5 +1,8 @@
 # Changelog
 
+## 11.14.1
+* Bumped `rustfs` to `1.0.7`
+
 ## 11.14.0
 * Bumped `agentChartTarget` to `6.34.0`
 
