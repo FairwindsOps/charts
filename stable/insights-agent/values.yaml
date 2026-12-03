@@ -408,7 +408,7 @@ kube-bench:
   aggregator:
     image:
       repository: us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench-aggregator
-      tag: "0.4.41"
+      tag: "0.4.42"
     resources:
       requests:
         cpu: 100m
@@ -844,7 +844,7 @@ right-sizer:
     # This image is for the controller, the agent only runs the Insights uploader.
     image:
       repository: us-docker.pkg.dev/fairwinds-ops/oss/right-sizer
-      tag: "0.6.45"
+      tag: "0.6.46"
       pullPolicy: Always
 
     # oom-detection.stateconfigmapname -- The name of a ConfigMap where controller
@@ -950,7 +950,7 @@ falco:
     port: 3031
   image:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/falco-agent
-    tag: "0.4.58"
+    tag: "0.4.59"
     pullPolicy: Always
   podSecurityContext:
     fsGroup: 101
@@ -1045,7 +1045,7 @@ onDemandJobRunner:
   pollInterval: "15s"
   image:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/on-demand-job-runner
-    tag: "0.2.51"
+    tag: "0.2.52"
     pullPolicy: Always
   podSecurityContext:
     fsGroup: 101
