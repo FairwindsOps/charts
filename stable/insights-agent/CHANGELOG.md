@@ -1,5 +1,11 @@
 # Changelog
 
+## 6.35.2
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/falco-agent` to `0.4.59`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench-aggregator` to `0.4.42`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/on-demand-job-runner` to `0.2.52`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/right-sizer` to `0.6.46`
+
 ## 6.35.1
 * Bumped `us-docker.pkg.dev/fairwinds-ops/oss/cloud-costs` to `1.2.1`
 
