@@ -1,5 +1,8 @@
 # Changelog
 
+## 11.14.2
+* Bumped `insights-api` to `19.0.24`
+
 ## 11.14.1
 * Bumped `rustfs` to `1.0.7`
 
