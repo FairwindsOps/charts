@@ -1,5 +1,11 @@
 # Changelog
 
+## 6.35.6
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-trivy` to `0.35.2`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/image-trust` to `0.1.36`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/kyverno-policy-sync` to `0.2.52`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/rbac-reporter` to `1.4.50`
+
 ## 6.35.5
 * Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench` to `0.6.45`
 * Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-opa` to `3.1.59`
