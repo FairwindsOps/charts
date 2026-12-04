@@ -4,7 +4,7 @@ dependencies:
   version: 11.3.2
 - name: prometheus
   repository: https://prometheus-community.github.io/helm-charts
-  version: 30.0.1
+  version: 31.0.2
 - name: insights-admission
   repository: https://charts.fairwinds.com/stable
   version: 2.2.0
@@ -23,5 +23,5 @@ dependencies:
 - name: device-metrics-exporter-charts
   repository: https://rocm.github.io/device-metrics-exporter
   version: v1.5.4
-digest: sha256:0496f0bd13ddefdb846e2b2ca1cad98e78fc4e2bb0c2b802accd577ddaf86141
-generated: "2026-12-01T17:03:09.540462797Z"
+digest: sha256:fec9b3e0ef25a76d0374677d34ba47ed3a814cab98e35783525016e7c8d96e1e
+generated: "2026-12-04T18:37:37.575036124Z"
