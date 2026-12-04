@@ -1,5 +1,11 @@
 # Changelog
 
+## 6.35.4
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/falco-agent` to `0.4.60`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench-aggregator` to `0.4.43`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/on-demand-job-runner` to `0.2.53`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/right-sizer` to `0.6.47`
+
 ## 6.35.3
 * Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench` to `0.6.44`
 * Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-opa` to `3.1.58`
