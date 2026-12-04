@@ -1,5 +1,14 @@
 # Changelog
 
+## 6.35.5
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench` to `0.6.45`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-opa` to `3.1.59`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/insights-event-watcher` to `0.2.84`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/kyverno` to `0.6.33`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/network-flow` to `0.0.38`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/network-flow-aggregator` to `0.0.42`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/workloads` to `2.18.11`
+
 ## 6.35.4
 * Bumped `us-docker.pkg.dev/fairwinds-ops/oss/falco-agent` to `0.4.60`
 * Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench-aggregator` to `0.4.43`
