@@ -255,7 +255,7 @@ rbac-reporter:
   timeout: 300
   image:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/rbac-reporter
-    tag: "1.4.49"
+    tag: "1.4.50"
   resources:
     requests:
       cpu: 100m
@@ -387,7 +387,7 @@ image-trust:
   env: {}
   image:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/image-trust
-    tag: "0.1.35"
+    tag: "0.1.36"
   resources:
     requests:
       cpu: 100m
@@ -439,7 +439,7 @@ trivy:
     TRIVY_JAVA_DB_REPOSITORY: ghcr.io/aquasecurity/trivy-java-db:1,public.ecr.aws/aquasecurity/trivy-java-db:1,docker.io/aquasec/trivy-java-db:1
   image:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/fw-trivy
-    tag: "0.35.1"
+    tag: "0.35.2"
   serviceAccount:
     annotations:
   resources:
@@ -1019,7 +1019,7 @@ kyverno-policy-sync:
   timeout: 600
   image:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/kyverno-policy-sync
-    tag: "0.2.51"
+    tag: "0.2.52"
   resources:
     requests:
       cpu: 500m
