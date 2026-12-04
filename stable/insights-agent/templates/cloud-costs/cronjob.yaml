@@ -82,6 +82,19 @@ spec:
               - {{ required "You must set cloudcosts.tagkey, please see https://insights.docs.fairwinds.com/technical-details/reports/aws-costs/#agent-configuration" .Values.cloudcosts.tagkey }}
               - --tagvalue
               - {{ required "You must set cloudcosts.tagvalue, please see https://insights.docs.fairwinds.com/technical-details/reports/aws-costs/#agent-configuration" .Values.cloudcosts.tagvalue }}
+              {{- $aws := .Values.cloudcosts.aws }}
+              {{- if or $aws.databasetagkey $aws.databasetagvalue }}
+              - --databasetagkey
+              - {{ required "You must set both cloudcosts.aws.databasetagkey and cloudcosts.aws.databasetagvalue" $aws.databasetagkey }}
+              - --databasetagvalue
+              - {{ required "You must set both cloudcosts.aws.databasetagkey and cloudcosts.aws.databasetagvalue" $aws.databasetagvalue }}
+              {{- end }}
+              {{- if or $aws.s3tagkey $aws.s3tagvalue }}
+              - --s3tagkey
+              - {{ required "You must set both cloudcosts.aws.s3tagkey and cloudcosts.aws.s3tagvalue" $aws.s3tagkey }}
+              - --s3tagvalue
+              - {{ required "You must set both cloudcosts.aws.s3tagkey and cloudcosts.aws.s3tagvalue" $aws.s3tagvalue }}
+              {{- end }}
             {{ include "security-context" . | indent 12 | trim }}
           {{ include "uploaderContainer" . | indent 10 | trim }}
             {{- end }}

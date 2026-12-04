@@ -720,6 +720,12 @@ cloudcosts:
   provider: aws  # aws, gcp, or azure
   aws:
     tagprefix: "resource_tags_user_"
+    # Optional. Both key and value are required together. Passed as --databasetagkey/--databasetagvalue.
+    databasetagkey: ""
+    databasetagvalue: ""
+    # Optional. Both key and value are required together. Passed as --s3tagkey/--s3tagvalue.
+    s3tagkey: ""
+    s3tagvalue: ""
   gcp:
     projectname: ""
     dataset: ""

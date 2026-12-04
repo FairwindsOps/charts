@@ -1,5 +1,8 @@
 # Changelog
 
+## 6.36.0
+* Cloud-costs AWS: optional `cloudcosts.aws.databasetagkey`/`databasetagvalue` and `cloudcosts.aws.s3tagkey`/`s3tagvalue`, passed as `--databasetagkey`/`--databasetagvalue` and `--s3tagkey`/`--s3tagvalue`. Requires cloud-costs `1.2.1` or newer.
+
 ## 6.35.6
 * Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-trivy` to `0.35.2`
 * Bumped `us-docker.pkg.dev/fairwinds-ops/oss/image-trust` to `0.1.36`
