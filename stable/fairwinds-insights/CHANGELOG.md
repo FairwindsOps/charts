@@ -1,5 +1,8 @@
 # Changelog
 
+## 11.16.0
+* Bumped `agentChartTarget` to `6.36.0`
+
 ## 11.15.0
 * Bumped `agentChartTarget` to `6.35.3`
 
