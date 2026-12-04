@@ -1,5 +1,8 @@
 # Changelog
 
+## 11.17.1
+* Bumped `insights-api` to `19.0.26`
+
 ## 11.17.0
 * Bumped `agentChartTarget` to `6.37.0`
 
