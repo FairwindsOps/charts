@@ -167,7 +167,7 @@ opa:
   timeout: 300
   image:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/fw-opa
-    tag: "3.1.58"
+    tag: "3.1.59"
   additionalAccess:
   # opa.defaultTargetResources -- A default list of Kubernetes targets to which OPA
   # policies will be applied.
@@ -220,7 +220,7 @@ workloads:
   timeout: 300
   image:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/workloads
-    tag: "2.18.10"
+    tag: "2.18.11"
   resources:
     requests:
       cpu: 100m
@@ -404,7 +404,7 @@ kube-bench:
   SkipVolumes: true
   image:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench
-    tag: "0.6.44"
+    tag: "0.6.45"
   aggregator:
     image:
       repository: us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench-aggregator
@@ -490,7 +490,7 @@ prometheus-metrics:
   tenantId: ""
   image:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/prometheus-collector
-    tag: "1.9.43"
+    tag: "1.9.44"
   resources:
     requests:
       cpu: 100m
@@ -1005,7 +1005,7 @@ kyverno:
   schedule: "rand * * * *"
   image:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/kyverno
-    tag: "0.6.32"
+    tag: "0.6.33"
   resources:
     requests:
       cpu: 100m
@@ -1075,7 +1075,7 @@ insights-event-watcher:
   enabled: false
   image:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/insights-event-watcher
-    tag: "0.2.83"
+    tag: "0.2.84"
     pullPolicy: Always
   # insights-event-watcher.logLevel -- Log level (debug, info, warn, error). Empty uses global.logLevel.
   logLevel: ""
@@ -1144,7 +1144,7 @@ network-observability:
   agent:
     image:
       repository: us-docker.pkg.dev/fairwinds-ops/oss/network-flow
-      tag: "0.0.37"
+      tag: "0.0.38"
       pullPolicy: Always
     gadgetVersion: ""
     collectorAddr: ""
@@ -1193,7 +1193,7 @@ network-observability:
   aggregator:
     image:
       repository: us-docker.pkg.dev/fairwinds-ops/oss/network-flow-aggregator
-      tag: "0.0.41"
+      tag: "0.0.42"
       pullPolicy: Always
     replicas: 1
     grpcPort: 4317
