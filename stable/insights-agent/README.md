@@ -191,6 +191,10 @@ Parameter | Description | Default
 `cloudcosts.aws.catalog` | Athena catalog | ""
 `cloudcosts.aws.workgroup` | Athena workgroup | ""
 `cloudcosts.aws.tagprefix` | Tag prefix for AWS CUR (e.g. resource_tags_user_) | resource_tags_user_
+`cloudcosts.aws.databasetagkey` | Optional AWS tag key for database product codes (RDS, Aurora, DynamoDB, and the rest). Requires `databasetagvalue` | ""
+`cloudcosts.aws.databasetagvalue` | Value for `databasetagkey`. Requires `databasetagkey` | ""
+`cloudcosts.aws.s3tagkey` | Optional AWS tag key for Amazon S3 lines. Requires `s3tagvalue` | ""
+`cloudcosts.aws.s3tagvalue` | Value for `s3tagkey`. Requires `s3tagkey` | ""
 `cloudcosts.gcp.projectname` | GCP project name | ""
 `cloudcosts.gcp.dataset` | BigQuery dataset name | ""
 `cloudcosts.gcp.billingaccount` | GCP billing account ID | ""

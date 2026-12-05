@@ -1,7 +1,82 @@
 # Changelog
 
-## 6.31.1
+## 6.37.1
 * Fixed the right-sizer controller Deployment failing to render when `right-sizer.controller.deployment.podAnnotations` is set, and added the `checksum/config` pod annotation (now hashing the right-sizer ConfigMap) whenever `right-sizer.config` is set
+
+## 6.37.0
+* Bumped `prometheus` to `31.0.*`
+
+## 6.36.0
+* Cloud-costs AWS: optional `cloudcosts.aws.databasetagkey`/`databasetagvalue` and `cloudcosts.aws.s3tagkey`/`s3tagvalue`, passed as `--databasetagkey`/`--databasetagvalue` and `--s3tagkey`/`--s3tagvalue`. Requires cloud-costs `1.2.1` or newer.
+
+## 6.35.6
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-trivy` to `0.35.2`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/image-trust` to `0.1.36`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/kyverno-policy-sync` to `0.2.52`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/rbac-reporter` to `1.4.50`
+
+## 6.35.5
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench` to `0.6.45`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-opa` to `3.1.59`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/insights-event-watcher` to `0.2.84`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/kyverno` to `0.6.33`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/network-flow` to `0.0.38`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/network-flow-aggregator` to `0.0.42`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/workloads` to `2.18.11`
+
+## 6.35.4
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/falco-agent` to `0.4.60`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench-aggregator` to `0.4.43`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/on-demand-job-runner` to `0.2.53`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/right-sizer` to `0.6.47`
+
+## 6.35.3
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench` to `0.6.44`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-opa` to `3.1.58`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-trivy` to `0.35.1`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/image-trust` to `0.1.35`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/insights-event-watcher` to `0.2.83`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/kyverno` to `0.6.32`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/kyverno-policy-sync` to `0.2.51`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/network-flow` to `0.0.37`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/network-flow-aggregator` to `0.0.41`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/rbac-reporter` to `1.4.49`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/workloads` to `2.18.10`
+
+## 6.35.2
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/falco-agent` to `0.4.59`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench-aggregator` to `0.4.42`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/on-demand-job-runner` to `0.2.52`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/right-sizer` to `0.6.46`
+
+## 6.35.1
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/cloud-costs` to `1.2.1`
+
+## 6.35.0
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/cloud-costs` to `1.2.0`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/insights-admission-controller` to `2.3.45`
+
+## 6.34.1
+* Fixed `kyverno` CronJob rendering the `LOG_LEVEL` env entry under `volumeMounts`, which failed Kubernetes schema validation.
+* Fixed duplicate `env` keys in CronJobs when `global.sslCertFileSecretName` and `global.sslCertFileSecretKey` are set. `SSL_CERT_FILE` is now set once per container.
+* Fixed `cloud-costs` GCP proxy variables rendering under `volumeMounts` instead of `env`.
+* Fixed `right-sizer` OOM detection controller failing to render when `global.proxy` is set.
+
+## 6.34.0
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-trivy` to `0.35.0`
+
+## 6.33.0
+* Bumped `prometheus` to `30.0.*`
+
+## 6.32.0
+* Bumped `prometheus` to `29.49.*`
+
+## 6.31.1
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/falco-agent` to `0.4.58`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-trivy` to `0.34.60`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/image-trust` to `0.1.34`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/right-sizer` to `0.6.45`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/workloads` to `2.18.9`
 
 ## 6.31.0
 * Bumped `insights-admission` to `2.2.*`

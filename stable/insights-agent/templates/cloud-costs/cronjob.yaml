@@ -63,6 +63,7 @@ spec:
             - name: AWS_DEFAULT_REGION
               value: {{ required "You must set cloudcosts.aws.region, please see https://insights.docs.fairwinds.com/technical-details/reports/aws-costs/#agent-configuration" .Values.cloudcosts.aws.region }}
             {{ include "proxy-env-spec" . | indent 12 | trim }}
+            {{ include "ssl-cert-file-env-spec" . | indent 12 | trim }}
             command: ["./cloud-costs.sh"]
             args:
               - --provider
@@ -81,11 +82,23 @@ spec:
               - {{ required "You must set cloudcosts.tagkey, please see https://insights.docs.fairwinds.com/technical-details/reports/aws-costs/#agent-configuration" .Values.cloudcosts.tagkey }}
               - --tagvalue
               - {{ required "You must set cloudcosts.tagvalue, please see https://insights.docs.fairwinds.com/technical-details/reports/aws-costs/#agent-configuration" .Values.cloudcosts.tagvalue }}
+              {{- $aws := .Values.cloudcosts.aws }}
+              {{- if or $aws.databasetagkey $aws.databasetagvalue }}
+              - --databasetagkey
+              - {{ required "You must set both cloudcosts.aws.databasetagkey and cloudcosts.aws.databasetagvalue" $aws.databasetagkey }}
+              - --databasetagvalue
+              - {{ required "You must set both cloudcosts.aws.databasetagkey and cloudcosts.aws.databasetagvalue" $aws.databasetagvalue }}
+              {{- end }}
+              {{- if or $aws.s3tagkey $aws.s3tagvalue }}
+              - --s3tagkey
+              - {{ required "You must set both cloudcosts.aws.s3tagkey and cloudcosts.aws.s3tagvalue" $aws.s3tagkey }}
+              - --s3tagvalue
+              - {{ required "You must set both cloudcosts.aws.s3tagkey and cloudcosts.aws.s3tagvalue" $aws.s3tagvalue }}
+              {{- end }}
             {{ include "security-context" . | indent 12 | trim }}
           {{ include "uploaderContainer" . | indent 10 | trim }}
             {{- end }}
           {{- if eq .Values.cloudcosts.provider "gcp" }}
-            {{ include "proxy-env-spec" . | indent 12 | trim }}
             - name: gcpconfig
               mountPath: /.config/gcloud/credentials
             - name: gcplogs
@@ -112,6 +125,9 @@ spec:
               - --days
               - "{{ .Values.cloudcosts.days }}"
               {{- end }}
+            env:
+            {{ include "proxy-env-spec" . | indent 12 | trim }}
+            {{ include "ssl-cert-file-env-spec" . | indent 12 | trim }}
             {{ include "security-context" . | indent 12 | trim }}
           {{ include "uploaderContainer" . | indent 10 | trim }}
             {{- end }}
@@ -123,6 +139,7 @@ spec:
             - name: AZURE_CONFIG_DIR
               value: /tmp/.azure
             {{ include "proxy-env-spec" . | indent 12 | trim }}
+            {{ include "ssl-cert-file-env-spec" . | indent 12 | trim }}
             command: ["./cloud-costs.sh"]
             args:
               - --provider

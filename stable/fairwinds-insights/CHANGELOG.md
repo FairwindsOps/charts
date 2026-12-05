@@ -1,5 +1,41 @@
 # Changelog
 
+## 11.17.1
+* Bumped `insights-api` to `19.0.26`
+
+## 11.17.0
+* Bumped `agentChartTarget` to `6.37.0`
+
+## 11.16.0
+* Bumped `agentChartTarget` to `6.36.0`
+
+## 11.15.0
+* Bumped `agentChartTarget` to `6.35.3`
+
+## 11.14.3
+* Bumped `insights-api` to `19.0.25`
+
+## 11.14.2
+* Bumped `insights-api` to `19.0.24`
+
+## 11.14.1
+* Bumped `rustfs` to `1.0.7`
+
+## 11.14.0
+* Bumped `agentChartTarget` to `6.34.0`
+
+## 11.13.1
+* Bumped `insights-api` to `19.0.23`
+
+## 11.13.0
+* Bumped `agentChartTarget` to `6.33.0`
+
+## 11.12.0
+* Bumped `agentChartTarget` to `6.32.0`
+
+## 11.11.0
+* Added default `temporalSchedulers` `hourly-kev-sync` and `daily-epss-sync`
+
 ## 11.10.1
 * Bumped `insights-api` to `19.0.22`
 

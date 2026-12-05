@@ -42,6 +42,7 @@ spec:
               value: {{ (index .Values "prometheus-metrics" "tenantId") | quote }}
             {{- end }}
             {{ include "proxy-env-spec" . | indent 12 | trim }}
+            {{ include "ssl-cert-file-env-spec" . | indent 12 | trim }}
             {{ include "log-level-env-spec" (list . (index .Values "prometheus-metrics" "logLevel")) | indent 12 | trim }}
             {{ include "security-context" . | indent 12 | trim }}
           {{ include "uploaderContainer" . | indent 10 | trim }}
