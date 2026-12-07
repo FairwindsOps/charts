@@ -936,7 +936,7 @@ postgresql:
   image:
     registry: quay.io
     repository: fairwinds/postgres-partman
-    tag: "18.0"
+    tag: "18.0.3"
   # -- Use the ephemeral postgresql cluster by default
   ephemeral: true
   # -- Let CloudNativePG manage PodDisruptionBudgets for the PostgreSQL cluster
@@ -1088,7 +1088,7 @@ timescale:
     # -- Optional registry prefix; leave empty for Docker Hub short form `timescale/timescaledb-ha:tag`
     registry: ""
     repository: timescale/timescaledb-ha
-    tag: pg17.9-ts2.25.1-all
+    tag: pg17.9-ts2.27.0-all
   # -- PostgreSQL major version for ClusterImageCatalog + imageCatalogRef (must match the image)
   imageCatalog:
     major: 17
