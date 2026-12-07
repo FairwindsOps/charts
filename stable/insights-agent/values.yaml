@@ -404,11 +404,11 @@ kube-bench:
   SkipVolumes: true
   image:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench
-    tag: "0.6.45"
+    tag: "0.6.46"
   aggregator:
     image:
       repository: us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench-aggregator
-      tag: "0.4.43"
+      tag: "0.4.44"
     resources:
       requests:
         cpu: 100m
@@ -1081,7 +1081,7 @@ insights-event-watcher:
   enabled: false
   image:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/insights-event-watcher
-    tag: "0.2.84"
+    tag: "0.2.85"
     pullPolicy: Always
   # insights-event-watcher.logLevel -- Log level (debug, info, warn, error). Empty uses global.logLevel.
   logLevel: ""
