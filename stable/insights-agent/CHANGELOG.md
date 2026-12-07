@@ -1,5 +1,10 @@
 # Changelog
 
+## 6.37.1
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench` to `0.6.46`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench-aggregator` to `0.4.44`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/insights-event-watcher` to `0.2.85`
+
 ## 6.37.0
 * Bumped `prometheus` to `31.0.*`
 
