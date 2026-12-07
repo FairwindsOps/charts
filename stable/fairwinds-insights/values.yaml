@@ -1088,7 +1088,7 @@ timescale:
     # -- Optional registry prefix; leave empty for Docker Hub short form `timescale/timescaledb-ha:tag`
     registry: ""
     repository: timescale/timescaledb-ha
-    tag: pg17.9-ts2.27.0-all
+    tag: pg17.12-ts2.32.0-all
   # -- PostgreSQL major version for ClusterImageCatalog + imageCatalogRef (must match the image)
   imageCatalog:
     major: 17
