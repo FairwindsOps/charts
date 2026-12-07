@@ -1,5 +1,8 @@
 # Changelog
 
+## 11.17.3
+* Bumped `insights-api` to `19.0.27`
+
 ## 11.17.2
 * Bumped `fairwinds/postgres-partman` to `18.0.3`
 * Bumped `timescale/timescaledb-ha` to `pg17.9-ts2.27.0-all`
