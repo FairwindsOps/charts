@@ -288,7 +288,7 @@ See [insights.docs.fairwinds.com](https://insights.docs.fairwinds.com/technical-
 | postgresql.postMigrate | bool | `false` | Set to `true` to run migrations after the install, upgrade |
 | postgresql.image.registry | string | `"quay.io"` |  |
 | postgresql.image.repository | string | `"fairwinds/postgres-partman"` |  |
-| postgresql.image.tag | string | `"18.0"` |  |
+| postgresql.image.tag | string | `"18.0.3"` |  |
 | postgresql.ephemeral | bool | `true` | Use the ephemeral postgresql cluster by default |
 | postgresql.enablePDB | bool | `true` | Let CloudNativePG manage PodDisruptionBudgets for the PostgreSQL cluster |
 | postgresql.sslMode | string | `"require"` | SSL mode for connecting to the database |
@@ -332,7 +332,7 @@ See [insights.docs.fairwinds.com](https://insights.docs.fairwinds.com/technical-
 | timescale.postgresqlDatabase | string | `"postgres"` | Name of the Postgres database |
 | timescale.image.registry | string | `""` | Optional registry prefix; leave empty for Docker Hub short form `timescale/timescaledb-ha:tag` |
 | timescale.image.repository | string | `"timescale/timescaledb-ha"` |  |
-| timescale.image.tag | string | `"pg17.9-ts2.25.1-all"` |  |
+| timescale.image.tag | string | `"pg17.9-ts2.27.0-all"` |  |
 | timescale.imageCatalog | object | `{"major":17}` | PostgreSQL major version for ClusterImageCatalog + imageCatalogRef (must match the image) |
 | timescale.postgresUID | int | `1000` | Container UID/GID for Timescale HA image (CNPG; often 1000 for timescaledb-ha) |
 | timescale.postgresGID | int | `1000` |  |
