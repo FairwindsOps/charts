@@ -1,5 +1,8 @@
 # Changelog
 
+## 6.39.0
+* Bumped `trivy` to `0.29.0`
+
 ## 6.38.0
 * Bumped `insights-admission` to `2.3.*`
 
