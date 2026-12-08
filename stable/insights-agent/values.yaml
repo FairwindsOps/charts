@@ -404,7 +404,7 @@ kube-bench:
   SkipVolumes: true
   image:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench
-    tag: "0.6.46"
+    tag: "0.6.47"
   aggregator:
     image:
       repository: us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench-aggregator
