@@ -6,7 +6,7 @@ A modified chart that only installs the datadog-apm agent
 
 ## Maintainers
 
-| Name | Email | Url |
+| Name | Email | URL |
 | ---- | ------ | --- |
 | sudermanjr |  |  |
 | Azahorscak |  |  |
