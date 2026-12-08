@@ -1,5 +1,8 @@
 # Changelog
 
+## 6.38.0
+* Bumped `insights-admission` to `2.3.*`
+
 ## 6.37.2
 * Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench` to `0.6.47`
 
