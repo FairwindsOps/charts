@@ -1,5 +1,8 @@
 # Changelog
 
+## 11.18.1
+* Bumped `insights-api` to `19.0.28`
+
 ## 11.18.0
 * Bumped `timescale/timescaledb-ha` to `pg17.12-ts2.32.0-all`
 
