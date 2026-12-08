@@ -7,7 +7,7 @@ dependencies:
   version: 31.0.2
 - name: insights-admission
   repository: https://charts.fairwinds.com/stable
-  version: 2.2.0
+  version: 2.3.1
 - name: falco
   repository: https://falcosecurity.github.io/charts
   version: 9.2.2
@@ -23,5 +23,5 @@ dependencies:
 - name: device-metrics-exporter-charts
   repository: https://rocm.github.io/device-metrics-exporter
   version: v1.5.4
-digest: sha256:fec9b3e0ef25a76d0374677d34ba47ed3a814cab98e35783525016e7c8d96e1e
-generated: "2026-12-04T18:37:37.575036124Z"
+digest: sha256:59c6b961aff36bee0480831415f421a050de93473e83bfd3a7d97cde88528970
+generated: "2026-12-08T12:46:31.335127257Z"
