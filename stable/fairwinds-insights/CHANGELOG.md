@@ -1,5 +1,8 @@
 # Changelog
 
+## 11.18.3
+* Added default `temporalSchedulers` entry `daily-exploit-risk-backlog-snapshot`
+
 ## 11.18.2
 * Bumped `insights-api` to `19.0.29`
 
