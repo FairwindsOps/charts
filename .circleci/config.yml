@@ -98,7 +98,7 @@ jobs:
       - run:
           name: Install helm-docs
           command: |
-            HELM_DOCS_VERSION=1.15.0
+            HELM_DOCS_VERSION=1.15.1
             cd /tmp
             curl -LO "https://github.com/norwoodj/helm-docs/releases/download/v${HELM_DOCS_VERSION}/helm-docs_${HELM_DOCS_VERSION}_Linux_x86_64.tar.gz"
             tar -zxvf "helm-docs_${HELM_DOCS_VERSION}_Linux_x86_64.tar.gz"
