@@ -94,6 +94,8 @@ serviceAccount:
 rbac:
   # rbac.create -- Create RBAC resources (ClusterRole, ClusterRoleBinding)
   create: true
+  # rbac.extraRules -- Additional RBAC rules appended to the ClusterRole (e.g. CRD kinds that releases create)
+  extraRules: []
 
 # podAnnotations -- Additional annotations for pods
 podAnnotations: {}
