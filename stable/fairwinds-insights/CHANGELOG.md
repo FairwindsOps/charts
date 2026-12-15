@@ -1,5 +1,8 @@
 # Changelog
 
+## 11.18.4
+* Bumped `alpine/kubectl` to `1.37.3`
+
 ## 11.18.3
 * Added default `temporalSchedulers` entry `daily-exploit-risk-backlog-snapshot`
 
