@@ -98,7 +98,7 @@ polaris:
     disabled: false
   image:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/polaris
-    tag: "v10.2.7"
+    tag: "v10.2.8"
   resources:
     requests:
       cpu: 100m
@@ -133,7 +133,7 @@ goldilocks:
   timeout: 300
   image:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/goldilocks
-    tag: "v4.16.5"
+    tag: "v4.16.6"
   controller:
     flags:
       on-by-default: true
@@ -167,7 +167,7 @@ opa:
   timeout: 300
   image:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/fw-opa
-    tag: "3.1.59"
+    tag: "3.1.60"
   additionalAccess:
   # opa.defaultTargetResources -- A default list of Kubernetes targets to which OPA
   # policies will be applied.
@@ -233,7 +233,7 @@ nova:
   logLevel: 3
   image:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/nova
-    tag: "v3.12.4"
+    tag: "v3.12.5"
   resources:
     requests:
       cpu: 100m
@@ -404,11 +404,11 @@ kube-bench:
   SkipVolumes: true
   image:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench
-    tag: "0.6.47"
+    tag: "0.6.48"
   aggregator:
     image:
       repository: us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench-aggregator
-      tag: "0.4.44"
+      tag: "0.4.45"
     resources:
       requests:
         cpu: 100m
@@ -464,7 +464,7 @@ pluto:
   targetVersions: ""
   image:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/pluto
-    tag: "v5.24.6"
+    tag: "v5.24.7"
   resources:
     requests:
       cpu: 100m
@@ -956,7 +956,7 @@ falco:
     port: 3031
   image:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/falco-agent
-    tag: "0.4.60"
+    tag: "0.4.61"
     pullPolicy: Always
   podSecurityContext:
     fsGroup: 101
@@ -1025,7 +1025,7 @@ kyverno-policy-sync:
   timeout: 600
   image:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/kyverno-policy-sync
-    tag: "0.2.52"
+    tag: "0.2.53"
   resources:
     requests:
       cpu: 500m
@@ -1051,7 +1051,7 @@ onDemandJobRunner:
   pollInterval: "15s"
   image:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/on-demand-job-runner
-    tag: "0.2.53"
+    tag: "0.2.54"
     pullPolicy: Always
   podSecurityContext:
     fsGroup: 101
@@ -1081,7 +1081,7 @@ insights-event-watcher:
   enabled: false
   image:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/insights-event-watcher
-    tag: "0.2.85"
+    tag: "0.2.86"
     pullPolicy: Always
   # insights-event-watcher.logLevel -- Log level (debug, info, warn, error). Empty uses global.logLevel.
   logLevel: ""
@@ -1150,7 +1150,7 @@ network-observability:
   agent:
     image:
       repository: us-docker.pkg.dev/fairwinds-ops/oss/network-flow
-      tag: "0.0.38"
+      tag: "0.0.39"
       pullPolicy: Always
     gadgetVersion: ""
     collectorAddr: ""
