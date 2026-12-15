@@ -1,5 +1,19 @@
 # Changelog
 
+## 6.39.1
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/falco-agent` to `0.4.61`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench` to `0.6.48`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench-aggregator` to `0.4.45`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-opa` to `3.1.60`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/goldilocks` to `v4.16.6`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/insights-event-watcher` to `0.2.86`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/kyverno-policy-sync` to `0.2.53`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/network-flow` to `0.0.39`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/nova` to `v3.12.5`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/on-demand-job-runner` to `0.2.54`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/pluto` to `v5.24.7`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/polaris` to `v10.2.8`
+
 ## 6.39.0
 * Bumped `trivy` to `0.29.0`
 
