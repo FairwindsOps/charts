@@ -1,5 +1,8 @@
 # Changelog
 
+## 11.18.5
+* Bumped `timescale/timescaledb-ha` to `pg17.12-ts2.32.1-all`
+
 ## 11.18.4
 * Bumped `alpine/kubectl` to `1.37.3`
 
