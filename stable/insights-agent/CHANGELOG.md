@@ -1,5 +1,22 @@
 # Changelog
 
+## 6.40.1
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/falco-agent` to `0.4.62`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench` to `0.6.49`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench-aggregator` to `0.4.46`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-opa` to `3.1.61`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-trivy` to `0.35.3`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/image-trust` to `0.1.37`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/insights-event-watcher` to `0.2.87`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/kyverno` to `0.6.34`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/kyverno-policy-sync` to `0.2.54`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/network-flow` to `0.0.40`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/network-flow-aggregator` to `0.0.43`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/on-demand-job-runner` to `0.2.55`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/rbac-reporter` to `1.4.51`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/right-sizer` to `0.6.48`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/workloads` to `2.18.12`
+
 ## 6.40.0
 * Bumped `us-docker.pkg.dev/fairwinds-ops/oss/nova` to `v3.13.0`
 * Added `nova.argocd.enabled` (default `true`) to grant Nova permission to list ArgoCD Applications (`argoproj.io/applications`)
