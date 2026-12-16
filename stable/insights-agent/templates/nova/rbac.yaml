@@ -49,4 +49,35 @@ subjects:
   - kind: ServiceAccount
     name: {{ include "insights-agent.fullname" . }}-nova
     namespace: {{ .Release.Namespace }}
+{{- if .Values.nova.argocd.enabled }}
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: {{ include "insights-agent.fullname" . }}-nova-argocd
+  labels:
+    app: insights-agent
+rules:
+- apiGroups:
+  - argoproj.io
+  resources:
+  - applications
+  verbs:
+  - list
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  name: {{ include "insights-agent.fullname" . }}-nova-argocd
+  labels:
+    app: insights-agent
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: {{ include "insights-agent.fullname" . }}-nova-argocd
+subjects:
+  - kind: ServiceAccount
+    name: {{ include "insights-agent.fullname" . }}-nova
+    namespace: {{ .Release.Namespace }}
+{{- end }}
 {{- end -}}

@@ -1,5 +1,9 @@
 # Changelog
 
+## 6.40.0
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/nova` to `v3.13.0`
+* Added `nova.argocd.enabled` (default `true`) to grant Nova permission to list ArgoCD Applications (`argoproj.io/applications`)
+
 ## 6.39.1
 * Bumped `us-docker.pkg.dev/fairwinds-ops/oss/falco-agent` to `0.4.61`
 * Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench` to `0.6.48`

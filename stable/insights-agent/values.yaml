@@ -231,9 +231,11 @@ nova:
   schedule: "rand * * * *"
   timeout: 300
   logLevel: 3
+  argocd:
+    enabled: true
   image:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/nova
-    tag: "v3.12.5"
+    tag: "v3.13.0"
   resources:
     requests:
       cpu: 100m
