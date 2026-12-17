@@ -1,5 +1,8 @@
 # Changelog
 
+## 6.41.0
+* Bumped `dcgm-exporter` to `4.10.0`
+
 ## 6.40.4
 * Bumped `us-docker.pkg.dev/fairwinds-ops/oss/polaris` to `v10.2.9`
 
