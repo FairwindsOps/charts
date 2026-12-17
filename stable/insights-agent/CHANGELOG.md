@@ -1,5 +1,10 @@
 # Changelog
 
+## 6.40.2
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/falco-agent` to `0.4.63`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-trivy` to `0.35.4`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/network-flow` to `0.0.41`
+
 ## 6.40.1
 * Bumped `us-docker.pkg.dev/fairwinds-ops/oss/falco-agent` to `0.4.62`
 * Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench` to `0.6.49`
