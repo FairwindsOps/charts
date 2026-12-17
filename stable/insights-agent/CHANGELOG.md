@@ -1,5 +1,8 @@
 # Changelog
 
+## 6.40.4
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/polaris` to `v10.2.9`
+
 ## 6.40.3
 * Bumped `us-docker.pkg.dev/fairwinds-ops/oss/falco-agent` to `0.4.64`
 * Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-kube-bench` to `0.6.51`
