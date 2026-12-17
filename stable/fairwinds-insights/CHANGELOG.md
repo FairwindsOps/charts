@@ -1,5 +1,8 @@
 # Changelog
 
+## 11.18.7
+* Bumped `insights-api` to `19.0.38`
+
 ## 11.18.6
 * Bumped `insights-api` to `19.0.37`
 
