@@ -1,7 +1,7 @@
 dependencies:
 - name: goldilocks
   repository: https://charts.fairwinds.com/stable
-  version: 11.3.2
+  version: 11.3.3
 - name: prometheus
   repository: https://prometheus-community.github.io/helm-charts
   version: 31.0.2
@@ -13,15 +13,15 @@ dependencies:
   version: 9.2.2
 - name: vpa
   repository: https://charts.fairwinds.com/stable
-  version: 5.2.1
+  version: 5.2.2
 - name: trivy
   repository: https://aquasecurity.github.io/helm-charts/
   version: 0.29.0
 - name: dcgm-exporter
   repository: https://nvidia.github.io/dcgm-exporter/helm-charts
-  version: 4.9.0
+  version: 4.10.0
 - name: device-metrics-exporter-charts
   repository: https://rocm.github.io/device-metrics-exporter
   version: v1.5.4
-digest: sha256:42aab6a31e912ac44b6ab4193e4ba4171607adec97a35332ad89689677cfc1f5
-generated: "2026-12-08T13:02:47.697705839Z"
+digest: sha256:e655b02fa79de5f84697e0818361da7c45abcaebd9cb5d942afac296aff50cb5
+generated: "2026-12-17T20:34:10.260603597Z"
