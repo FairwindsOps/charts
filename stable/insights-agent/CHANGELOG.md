@@ -1,5 +1,8 @@
 # Changelog
 
+## 6.42.1
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/insights-event-watcher` to `0.2.90`
+
 ## 6.42.0
 * Bumped `prometheus` to `31.2.*`
 
