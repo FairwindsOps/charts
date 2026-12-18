@@ -1,5 +1,8 @@
 # Changelog
 
+## 6.42.2
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/nova` to `v3.13.1`
+
 ## 6.42.1
 * Bumped `us-docker.pkg.dev/fairwinds-ops/oss/insights-event-watcher` to `0.2.90`
 
