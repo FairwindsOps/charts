@@ -1,5 +1,8 @@
 # Changelog
 
+## 11.21.0
+* Bumped `temporal` to `1.9.0`
+
 ## 11.20.0
 * Bumped `agentChartTarget` to `6.42.1`
 
