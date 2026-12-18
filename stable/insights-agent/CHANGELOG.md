@@ -1,5 +1,8 @@
 # Changelog
 
+## 6.42.0
+* Bumped `prometheus` to `31.2.*`
+
 ## 6.41.0
 * Bumped `dcgm-exporter` to `4.10.0`
 
