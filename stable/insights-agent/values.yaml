@@ -1083,7 +1083,7 @@ insights-event-watcher:
   enabled: false
   image:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/insights-event-watcher
-    tag: "0.2.89"
+    tag: "0.2.90"
     pullPolicy: Always
   # insights-event-watcher.logLevel -- Log level (debug, info, warn, error). Empty uses global.logLevel.
   logLevel: ""
