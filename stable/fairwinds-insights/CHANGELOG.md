@@ -1,5 +1,8 @@
 # Changelog
 
+## 11.21.1
+* Bumped `alpine/kubectl` to `1.37.4`
+
 ## 11.21.0
 * Bumped `temporal` to `1.9.0`
 
