@@ -235,7 +235,7 @@ nova:
     enabled: true
   image:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/nova
-    tag: "v3.13.0"
+    tag: "v3.13.1"
   resources:
     requests:
       cpu: 100m
