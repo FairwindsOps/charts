@@ -113,7 +113,7 @@ jobs:
 
   lint-scripts:
     docker:
-      - image: koalaman/shellcheck-alpine:v0.11.0
+      - image: koalaman/shellcheck-alpine:v0.12.0
     steps:
       - checkout
       - run:
