@@ -1,5 +1,8 @@
 # Changelog
 
+## 11.21.2
+* Bumped `insights-api` to `19.0.42`
+
 ## 11.21.1
 * Bumped `alpine/kubectl` to `1.37.4`
 
