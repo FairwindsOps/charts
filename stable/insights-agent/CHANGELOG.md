@@ -1,5 +1,8 @@
 # Changelog
 
+## 6.43.0
+* Bumped `prometheus` to `31.3.*`
+
 ## 6.42.3
 * Bumped `us-docker.pkg.dev/fairwinds-ops/oss/falco-agent` to `0.4.65`
 * Bumped `us-docker.pkg.dev/fairwinds-ops/oss/network-flow` to `0.0.42`
