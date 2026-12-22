@@ -492,7 +492,7 @@ prometheus-metrics:
   tenantId: ""
   image:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/prometheus-collector
-    tag: "1.9.47"
+    tag: "1.9.48"
   resources:
     requests:
       cpu: 100m
@@ -958,7 +958,7 @@ falco:
     port: 3031
   image:
     repository: us-docker.pkg.dev/fairwinds-ops/oss/falco-agent
-    tag: "0.4.64"
+    tag: "0.4.65"
     pullPolicy: Always
   podSecurityContext:
     fsGroup: 101
@@ -1152,7 +1152,7 @@ network-observability:
   agent:
     image:
       repository: us-docker.pkg.dev/fairwinds-ops/oss/network-flow
-      tag: "0.0.41"
+      tag: "0.0.42"
       pullPolicy: Always
     gadgetVersion: ""
     collectorAddr: ""
@@ -1201,7 +1201,7 @@ network-observability:
   aggregator:
     image:
       repository: us-docker.pkg.dev/fairwinds-ops/oss/network-flow-aggregator
-      tag: "0.0.45"
+      tag: "0.0.46"
       pullPolicy: Always
     replicas: 1
     grpcPort: 4317

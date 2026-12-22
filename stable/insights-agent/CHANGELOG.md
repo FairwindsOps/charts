@@ -1,5 +1,10 @@
 # Changelog
 
+## 6.42.3
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/falco-agent` to `0.4.65`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/network-flow` to `0.0.42`
+* Bumped `us-docker.pkg.dev/fairwinds-ops/oss/network-flow-aggregator` to `0.0.46`
+
 ## 6.42.2
 * Bumped `us-docker.pkg.dev/fairwinds-ops/oss/nova` to `v3.13.1`
 
