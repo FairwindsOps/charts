@@ -284,7 +284,7 @@ See [insights.docs.fairwinds.com](https://insights.docs.fairwinds.com/technical-
 | cnpg.defaultVersion | string | `"1.28.1"` | Fallback CloudNativePG operator version when version is "latest" but resolution from GitHub fails |
 | cnpg.webhook | object | `{"mutating":{"create":true},"validating":{"create":true}}` | CloudNativePG operator configuration |
 | cnpg.crds.create | bool | `true` |  |
-| cnpg.clusterReadyTimeoutSeconds | int | `600` |  |
+| cnpg.clusterReadyTimeoutSeconds | int | `600` | Per-cluster timeout for `kubectl wait --for=condition=Ready` on each CNPG Cluster in the pre-install hook (PostgreSQL and Timescale when ephemeral). Keeps the hook from finishing before both databases accept connections. |
 | postgresql.postMigrate | bool | `false` | Set to `true` to run migrations after the install, upgrade |
 | postgresql.image.registry | string | `"quay.io"` |  |
 | postgresql.image.repository | string | `"fairwinds/postgres-partman"` |  |
@@ -380,7 +380,7 @@ See [insights.docs.fairwinds.com](https://insights.docs.fairwinds.com/technical-
 | reportStorage.s3Endpoint | string | `nil` | Full URL for S3-compatible API when strategy is `rustfs` and RustFS runs outside the cluster (required when `rustfs.install` is false) |
 | reportStorage.s3CredentialsSecret | string | `nil` | Secret with `accessKeyId` and `secretAccessKey` when strategy is `rustfs` and `rustfs.install` is false (external S3-compatible storage) |
 | reportStorage.fixturesDir | string | `nil` | Directory to store files in for local. |
-| rustfs.install | bool | `true` |  |
+| rustfs.install | bool | `true` | Install RustFS in-cluster for report storage. Prefer `helm install|upgrade --wait --wait-for-jobs` so the bucket Job completes before Helm exits. |
 | rustfs.secret.existingSecret | string | `""` | Use an existing Secret with RUSTFS_ACCESS_KEY and RUSTFS_SECRET_KEY instead of chart-managed credentials. |
 | rustfs.secret.allowInsecureDefaults | bool | `false` |  |
 | rustfs.secret.rustfs.access_key | string | `"change-me-to-a-real-access-key"` | Access key for the RustFS secret. |
