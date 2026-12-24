@@ -177,6 +177,7 @@ Parameter | Description | Default
 `prometheus-metrics.bearerTokenSecretKey` | Key within the secret containing the bearer token | `"token"`
 `prometheus-metrics.tenantId` | Tenant ID for multi-tenant Prometheus backends like Grafana Mimir (sets `X-Scope-OrgID` header) | `""`
 `nova.logLevel` | The klog log-level to use when running Nova | `3`
+`nova.argocd.enabled` | Grant Nova RBAC permission to list ArgoCD Applications | `true`
 `pluto.targetVersions` | The versions to target, e.g. `k8s=1.21.0` | Defaults to current Kubernetes version
 `cloudcosts.enabled` | Enable the cloud-costs report (AWS, GCP, or Azure) | false
 `cloudcosts.provider` | Cloud provider: `aws`, `gcp`, or `azure` | aws

@@ -1,5 +1,63 @@
 # Changelog
 
+## 11.22.0
+* Bumped `agentChartTarget` to `6.43.0`
+
+## 11.21.2
+* Bumped `insights-api` to `19.0.42`
+
+## 11.21.1
+* Bumped `alpine/kubectl` to `1.37.4`
+
+## 11.21.0
+* Bumped `temporal` to `1.9.0`
+
+## 11.20.0
+* Bumped `agentChartTarget` to `6.42.1`
+
+## 11.19.1
+* Bumped `insights-api` to `19.0.40`
+
+## 11.19.0
+* Bumped `agentChartTarget` to `6.40.4`
+
+## 11.18.9
+* Bumped `insights-api` to `19.0.39`
+
+## 11.18.8
+* Bumped `timescale/timescaledb-ha` to `pg17.12-ts2.32.2-all`
+
+## 11.18.7
+* Bumped `insights-api` to `19.0.38`
+
+## 11.18.6
+* Bumped `insights-api` to `19.0.37`
+
+## 11.18.5
+* Bumped `timescale/timescaledb-ha` to `pg17.12-ts2.32.1-all`
+
+## 11.18.4
+* Bumped `alpine/kubectl` to `1.37.3`
+
+## 11.18.3
+* Added default `temporalSchedulers` entry `daily-exploit-risk-backlog-snapshot`
+
+## 11.18.2
+* Bumped `insights-api` to `19.0.29`
+
+## 11.18.1
+* Bumped `insights-api` to `19.0.28`
+
+## 11.18.0
+* Bumped `timescale/timescaledb-ha` to `pg17.12-ts2.32.0-all`
+
+## 11.17.3
+* Bumped `insights-api` to `19.0.27`
+
+## 11.17.2
+* Bumped `fairwinds/postgres-partman` to `18.0.3`
+* Bumped `timescale/timescaledb-ha` to `pg17.9-ts2.27.0-all`
+
 ## 11.17.1
 * Bumped `insights-api` to `19.0.26`
 

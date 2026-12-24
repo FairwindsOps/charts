@@ -168,6 +168,7 @@ pruner:
 | serviceAccount.name | string | `""` | Name of an existing ServiceAccount to use (if create is false) |
 | serviceAccount.annotations | object | `{}` | Annotations for the ServiceAccount |
 | rbac.create | bool | `true` | Create RBAC resources (ClusterRole, ClusterRoleBinding) |
+| rbac.extraRules | list | `[]` | Additional RBAC rules appended to the ClusterRole (e.g. CRD kinds that releases create) |
 | podAnnotations | object | `{}` | Additional annotations for pods |
 | podLabels | object | `{}` | Additional labels for pods |
 | resources | object | `{"limits":{"memory":"128Mi"},"requests":{"cpu":"10m","memory":"32Mi"}}` | Resource requests and limits |

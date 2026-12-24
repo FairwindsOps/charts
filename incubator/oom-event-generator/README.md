@@ -13,7 +13,7 @@ A Helm chart to install kubernetes-oom-event-generator
 
 ## Maintainers
 
-| Name | Email | Url |
+| Name | Email | URL |
 | ---- | ------ | --- |
 | denraf |  |  |
 

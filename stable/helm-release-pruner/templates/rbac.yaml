@@ -49,6 +49,10 @@ rules:
   - apiGroups: ["networking.k8s.io"]
     resources: ["ingresses", "networkpolicies"]
     verbs: ["list", "get", "delete"]
+  # Gateway API (HTTPRoute, GRPCRoute)
+  - apiGroups: ["gateway.networking.k8s.io"]
+    resources: ["httproutes", "grpcroutes"]
+    verbs: ["list", "get", "delete"]
   # AWS Load Balancer Controller (TargetGroupBindings for Ingress/LoadBalancer Services)
   - apiGroups: ["elbv2.k8s.aws"]
     resources: ["targetgroupbindings"]
@@ -68,6 +72,9 @@ rules:
   - apiGroups: ["postgresql.cnpg.io"]
     resources: ["clusters", "clusterimagecatalogs"]
     verbs: ["list", "get", "delete"]
+  {{- with .Values.rbac.extraRules }}
+  {{- toYaml . | nindent 2 }}
+  {{- end }}
 ---
 apiVersion: rbac.authorization.k8s.io/v1
 kind: ClusterRoleBinding
