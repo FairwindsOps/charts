@@ -1,5 +1,8 @@
 # Changelog
 
+## 11.23.0
+* Bumped `agentChartTarget` to `6.44.0`
+
 ## 11.22.2
 * Updated chart documentation (`README.md` and `values.yaml` comments)
 
