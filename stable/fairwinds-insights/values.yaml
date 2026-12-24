@@ -713,7 +713,7 @@ mcp:
     periodSeconds: 10
     timeoutSeconds: 3
     failureThreshold: 3
-  # -- Optional startup probe (e.g. set `tcpSocket.port: http` and `failureThreshold` for slow starts)
+  # Optional startup probe (e.g. set `tcpSocket.port: http` and `failureThreshold` for slow starts)
   # startupProbe: {}
   # -- Mount extra volumes (e.g. custom CA)
   extraVolumeMounts: []

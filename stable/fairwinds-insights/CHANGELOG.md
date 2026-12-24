@@ -1,5 +1,8 @@
 # Changelog
 
+## 11.22.2
+* Updated chart documentation (`README.md` and `values.yaml` comments)
+
 ## 11.22.1
 * Bumped `insights-api` to `19.0.44`
 
