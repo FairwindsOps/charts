@@ -1,5 +1,8 @@
 # Changelog
 
+## 6.44.1
+* Fixed the right-sizer controller Deployment failing to render when `right-sizer.controller.deployment.podAnnotations` is set, and added the `checksum/config` pod annotation (now hashing the right-sizer ConfigMap) whenever `right-sizer.config` is set
+
 ## 6.44.0
 * Bumped `us-docker.pkg.dev/fairwinds-ops/oss/fw-trivy` to `0.36.0`
 
