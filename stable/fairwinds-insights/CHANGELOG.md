@@ -1,5 +1,8 @@
 # Changelog
 
+## 11.25.0
+* Bumped `temporal` to `1.10.0`
+
 ## 11.24.0
 * Bumped `rustfs` to `1.1.0`
 
