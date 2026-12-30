@@ -1,5 +1,8 @@
 # Changelog
 
+## 11.25.1
+* Bumped `insights-api` to `19.0.47`
+
 ## 11.25.0
 * Bumped `temporal` to `1.10.0`
 
